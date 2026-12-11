@@ -1,185 +1,259 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keyworlds" content="Отопление, водоснабжение, водоотведение, проектирование, 
-    монтаж котельного оборудования, тёплые полы">
-    <meta name="deskription" content="Оказание услуг по проектированию, монтажу и эксплуатации
-    систем отопления и водоснабжения">
-      <title>СанТехPRO!</title>
-      <link rel="stylesheet" href="styles.css">
-      
-      </head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>СанТехPRO — отопление, водоснабжение, канализация под ключ</title>
+  <meta name="description" content="Расчёт, проектирование, монтаж и сервис систем отопления, водоснабжения и канализации. Котельное и насосное оборудование, тёплые полы, очистка воды. Опыт более 10 лет, 100+ объектов.">
+  <meta name="keywords" content="отопление, водоснабжение, канализация, проектирование, монтаж, котельное оборудование, насосное оборудование, тёплый пол, очистка воды">
+  <meta name="author" content="СанТехPRO">
+  <meta name="theme-color" content="#0e7490">
 
-    <body>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 
-      <div class="container">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="СанТехPRO — отопление и водоснабжение под ключ">
+  <meta property="og:description" content="Расчёт, проектирование, монтаж и сервис инженерных систем. Опыт более 10 лет, 100+ объектов.">
+  <meta property="og:image" content="Avatar.jpg">
+  <meta property="og:locale" content="ru_RU">
 
-      
-      <header class="card header">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "СанТехPRO",
+    "description": "Проектирование, монтаж и обслуживание систем отопления, водоснабжения и канализации.",
+    "image": "Avatar.jpg",
+    "telephone": "+7-000-000-00-00",
+    "areaServed": "RU",
+    "founder": {
+      "@type": "Person",
+      "name": "Покровский Алексей Олегович",
+      "jobTitle": "Руководитель рабочей группы"
+    }
+  }
+  </script>
+</head>
 
-        <img src="Avatar.jpg" class="avatar" alt="СанТехPRO">
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
 
-        <div class="info">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="СанТехPRO — на главную">
+        <img class="brand-logo" src="Avatar.jpg" alt="" width="40" height="40">
+        <span class="brand-name">СанТехPRO</span>
+      </a>
 
-         <h1> СанТехPRO!!! </h1>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
 
-         <h2>  Монтаж систем - Отопления и Водоснабжения!!! </h2>          
+      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#experience">Опыт</a>
+        <a href="#contact">Контакты</a>
+        <!-- TODO: заменить на реальный телефон -->
+        <a class="btn btn-primary nav-cta" href="tel:+70000000000">Позвонить</a>
+      </nav>
+    </div>
+  </header>
 
-        <div class="card info-text">
-
-      <p> 
-        <strong>Покровский Алексей Олегович</strong> - Руководитель рабочей группы!</p>
-      <p>
-          Опыт работы на рынке - <strong>более 10 лет</strong>, <strong> 100+ Сданных в эксплуатацию объектов! </strong> </p>
-      <p> 
-          Монтаж котельного и насосного оборудования, умные системы <strong><em>"Тёплый пол"</em></strong>.... </p>
-      <p>
+  <main id="main">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Отопление · Водоснабжение · Канализация</p>
+          <h1>Монтаж инженерных систем под ключ</h1>
+          <p class="lead">
+            Расчёт, проектирование, монтаж и сервис котельного и насосного оборудования.
+            Тёплые полы, системы очистки воды, автономные системы водоснабжения и канализации.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Оставить заявку</a>
+            <!-- TODO: заменить на реальный телефон -->
+            <a class="btn btn-ghost" href="tel:+70000000000">Позвонить</a>
+          </div>
+          <ul class="stats" aria-label="Ключевые показатели">
+            <li><strong>10+</strong><span>лет опыта</span></li>
+            <li><strong>100+</strong><span>объектов сдано</span></li>
+            <li><strong>Под&nbsp;ключ</strong><span>от проекта до сервиса</span></li>
+          </ul>
         </div>
 
-         <div class="contact">
+        <div class="hero-media">
+          <img src="Avatar.jpg" alt="Покровский Алексей Олегович — руководитель рабочей группы СанТехPRO" width="560" height="560">
+          <div class="hero-card">
+            <strong>Покровский Алексей Олегович</strong>
+            <span>Руководитель рабочей группы</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-         <h3> Контакты: </h3>
+    <!-- Услуги -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Что мы делаем</h2>
+          <p>Полный цикл — от замера на объекте до сервисного обслуживания.</p>
+        </header>
 
-            <a href="https://web.telegram.org" target="_blank"> Telegram </a>
-            
-            <a href="https://https://www.youtube.com/" target="_blank"> Youtube </a>
-            
-            <a href="https://www.avito.ru" target="_blank"> Avito </a>
+        <div class="cards">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Расчёт</h3>
+            <ul>
+              <li>Выезд на объект</li>
+              <li>Снятие размеров</li>
+              <li>Запись и учёт пожеланий</li>
+            </ul>
+          </article>
 
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Проектирование</h3>
+            <ul>
+              <li>Составление проекта</li>
+              <li>Отопление, водоснабжение, канализация</li>
+              <li>Смета по работам и материалам</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Монтаж</h3>
+            <ul>
+              <li>Котельные, насосные, системы очистки воды</li>
+              <li>Радиаторное отопление, «тёплый пол»</li>
+              <li>Центральные и автономные системы</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-num">04</span>
+            <h3>Эксплуатация</h3>
+            <ul>
+              <li>Ввод в эксплуатацию</li>
+              <li>Опрессовочные и пусконаладочные работы</li>
+              <li>Сервисное обслуживание оборудования</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Опыт -->
+    <section id="experience" class="section section-alt">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Опыт работы</h2>
+          <p>Практика на объектах разного масштаба.</p>
+        </header>
+
+        <div class="table-wrap">
+          <table class="exp-table">
+            <caption class="visually-hidden">Опыт работы по организациям</caption>
+            <thead>
+              <tr>
+                <th scope="col">Организация</th>
+                <th scope="col">Должность</th>
+                <th scope="col">Годы</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Организация">ОАО «Энергия»</td>
+                <td data-label="Должность">Мастер СМР</td>
+                <td data-label="Годы">2013–2015</td>
+              </tr>
+              <tr>
+                <td data-label="Организация">ООО «Газпром»</td>
+                <td data-label="Должность">Слесарь-сантехник</td>
+                <td data-label="Годы">2015–2017</td>
+              </tr>
+              <tr>
+                <td data-label="Организация">ООО «Спецстройинвест»</td>
+                <td data-label="Должность">Слесарь-сантехник</td>
+                <td data-label="Годы">2017–2018</td>
+              </tr>
+              <tr>
+                <td data-label="Организация">ООО «Startaff»</td>
+                <td data-label="Должность">Мастер СМР</td>
+                <td data-label="Годы">2018–2020</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section">
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          <h2>Связаться с нами</h2>
+          <p>Опишите объект — подскажем по расчёту, материалам и срокам.</p>
+
+          <ul class="contact-list">
+            <!-- TODO: заменить телефон -->
+            <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+            <!-- TODO: заменить email -->
+            <li><a href="mailto:info@example.com">info@example.com</a></li>
+          </ul>
+
+          <ul class="socials" aria-label="Мессенджеры и площадки">
+            <!-- TODO: заменить на реальные ссылки -->
+            <li><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://www.avito.ru" target="_blank" rel="noopener">Avito</a></li>
+            <li><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Оставить заявку</h3>
+
+          <div class="field">
+            <label for="name">Ваше имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
             </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+            </div>
+          </div>
 
+          <div class="field">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" placeholder="Коротко об объекте и задаче" required></textarea>
+          </div>
 
-        </div>
-
-      </header>
-
-        <!-- <hr  size="6" color="grey"> -->
-
-        <div class="info-text2">
-
-        <div class="card block2">
-
-     <h2> Виды работ: </h2>
-
-    <ul class="list">
-      
-      <li> <strong> Расчёт </strong>  <ul>
-        <li>Выезд на объект</li>
-        <li>Снятие размеров</li>
-        <li>Запись и учёт пожеланий</li>
-          </ul> </li>
-
-      <li> <strong>Проектирование</strong>  <ul>
-        <li> Составление проекта </li>
-        <li> Отопление, Водоснабжение, Канализация</li>
-        <li> Составление сметы по работам и Материалам</li>
-          </ul></li>
-
-      <li> <strong>Монтаж</strong> <ul>
-        <li> Котельных, Насосных, Систем очистки воды</li>
-        <li> Радиаторное отопление, Системы "Тёплый пол"</li>
-        <li> Центральные и Автономные системы Водоснабжения и Канализации</li>
-          </ul></li>
-          
-      <li> <strong>Эксплуатация</strong> <ul>
-        <li> Введение в эксплуатацию </li>
-        <li> Опресовочные и Пуско наладочные работы </li>
-        <li> Сервисное обслуживание оборудования </li>
-          </ul></li>
-    </ul>
-
-    </div>
-
-<div class="card block3">
-
-    <!-- <h2 class="bg-blue"> Опыт работы: </h2> 
-        <table width="500" class="bg-green">-->
-
-          <h2> Опыт работы: </h2>
-
-      <table class="table">
-
-          <thead>
-            <tr>
-              <th> Организация: </th>
-              <th> Должность: </th>
-              <th> Год работы: </th>
-            </tr>
-          </thead>
-
-        <tbody>
-
-          <tr>
-          <td>"ОАО Энергия"</td>
-          <td>Мастер СМР</td>
-          <td>2013-2015</td>
-        </tr>
-
-          <tr>
-          <td>"ООО Газпром"</td>
-          <td>Слесарь-сантехник</td>
-          <td>2015-2017</td>
-        </tr>
-
-        <tr>
-          <td>"ООО Спецстройинвест"</td>
-          <td>Слесарь-сантехник</td>
-          <td>2017-2018</td>
-        </tr>
-
-        <tr>
-          <td>" ООО Startaff"</td>
-          <td>Мастер СМР</td>
-          <td>2018-2020</td>
-        </tr>
-        </tbody>
-        </table>
-
+          <button class="btn btn-primary btn-block" type="submit">Отправить</button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
       </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> СанТехPRO</span>
+      <a href="#home">Наверх ↑</a>
     </div>
+  </footer>
 
-    <div class="card block4">
-
-        <form class="form">
-
-          <h2> Связаться с нами: </h2>
-
-          <div class="form-row">
-
-          <div class="form-group">
-            <label for="text">Ваше Имя:</label>
-            <input name="text" id="text" placeholder="Как к вам обращаться...">
-          </div>
-
-          <div class="form-group">
-            <label for="text1">Ваш телефон:</label>
-            <input name="text" id="text1" placeholder="+7(....)">
-          </div>
-
-          <div class="form-group">
-          <label for="email">Ваш Email:</label>
-          <input name="email" id="email" placeholder="Введите email...">
-          
-          </div>
-
-        </div>
-
-          <div class="form-group">
-            <label for="messege">Сообщение:</label>
-          <textarea id="messege" cols="20" rows="10" placeholder="Введите сообщениие..."></textarea>
-          </div>
-
-          <div>
-            <button type="submit" class="btn">Отправить</button>
-          </div>
-
-          </form>
-      </div>
-
-  </div>
-
+  <script src="script.js" defer></script>
 </body>
 </html>
